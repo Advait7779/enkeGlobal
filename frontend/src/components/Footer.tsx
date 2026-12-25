@@ -168,6 +168,17 @@ export default function Footer() {
               </a>
             </div>
           </div>
+          <div className="mt-4 pt-4 border-t border-gray-800/80 text-center text-xs">
+            <span className="text-slate-300">Website Designed &amp; Developed by </span>
+            <a
+              href="https://advaitdigital.co.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-[#facc15] hover:underline"
+            >
+              Advait Digital
+            </a>
+          </div>
         </div>
       </div>
     </footer>
